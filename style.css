@@ -1,0 +1,98 @@
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 80px auto;
+}
+.hero-content {
+    flex: 1;
+}
+
+.tagline {
+    color: rgb(138, 43, 226);
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: 56px;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: rgb(138, 43, 226);
+}
+
+.hero-text {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 550px;
+}
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.hero-buttons button {
+    padding: 14px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero-buttons button:first-child {
+    background-color: rgb(138, 43, 226);
+    color: white;
+}
+
+.hero-buttons button:last-child {
+    background-color: white;
+    color: rgb(138, 43, 226);
+    border: 2px solid rgb(138, 43, 226);
+}
+.dashboard {
+    flex: 1;
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard h2 {
+    margin-top: 0;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.stat-card {
+    background-color: rgb(245, 240, 255);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.stat-card p {
+    margin: 0;
+}
+
+.stat-card h3 {
+    font-size: 30px;
+    margin: 10px 0 0;
+}
+.dashboard h4 {
+    margin-top: 30px;
+}
+
+.dashboard > p {
+    font-size: 14px;
+    margin: 12px 0;
+}
